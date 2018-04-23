@@ -1,2 +1,2 @@
-![](file:///C:/Users/40197/Desktop/QQ%E5%9B%BE%E7%89%8720180423192457.png)
+![](https://github.com/tlzuo/vue-scroll-picker/blob/master/img/scrollPicker.png)
 see index.html
